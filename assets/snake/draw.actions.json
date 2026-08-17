@@ -1,0 +1,25 @@
+[
+  {
+    "op": "fill_circle",
+    "cx": 14,
+    "cy": 16,
+    "r": 10,
+    "color": "#2fd07aff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 2,
+    "y": 11,
+    "width": 14,
+    "height": 10,
+    "color": "#2fd07aff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 7,
+    "y": 8,
+    "width": 11,
+    "height": 3,
+    "color": "#5be894ff"
+  }
+]
